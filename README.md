@@ -4,6 +4,11 @@ Founder of [Levo Studio](https://levo-studio.com). I build and run web apps, API
 
 Currently building [Velve](https://velve.dev), a European deployment platform.
 
-**Selected work:** [Score](https://github.com/Levo-Studio/score) · [Reps](https://github.com/Levo-Studio/reps) · [whodis](https://github.com/Levo-Studio/whodis) · [Velve Auth](https://github.com/velve-dev/velve-auth)
+**Selected work:** 
+
+- [whodis](https://github.com/Levo-Studio/whodis) 
+- [Velve Auth](https://github.com/velve-dev/velve-auth)
+- [Score](https://github.com/Levo-Studio/score)  
+- [Reps](https://github.com/Levo-Studio/reps) 
 
 [juliusgrimm.dev](https://juliusgrimm.dev) · [LinkedIn](https://linkedin.com/in/julius-gr/) · me@juliusgrimm.dev
