@@ -1,13 +1,14 @@
 # Julius Grimm
 
-Founder of [Levo Studio](https://levo-studio.com). I build and run web apps, APIs and iOS apps, mostly in TypeScript and Swift, hosted in Europe.
+Privacy advocate & Founder of [Levo Studio](https://levo-studio.com). I care about who can see your data, where it lives and who gets to decide, and I'd rather build the alternative than complain about it. 
 
-Currently building [Velve](https://velve.dev), a European deployment platform.
+So that's what I do: I start companies and shape their products end to end, from the problem and the architecture to what we deliberately leave out.
+
+Currently I am building [Velve](https://velve.dev), a European deployment platform.
 
 **Selected work:** 
 
 - [whodis](https://github.com/Levo-Studio/whodis) 
-- [Velve Auth](https://github.com/velve-dev/velve-auth)
 - [Score](https://github.com/Levo-Studio/score)  
 - [Reps](https://github.com/Levo-Studio/reps) 
 
