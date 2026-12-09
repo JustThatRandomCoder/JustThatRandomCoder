@@ -4,7 +4,7 @@ Privacy advocate & Founder of [Levo Studio](https://levo-studio.com). I care abo
 
 So that's what I do: I start companies and shape their products end to end, from the problem and the architecture to what we deliberately leave out.
 
-Currently I am building [Velve](https://velve.dev), a European deployment platform.
+Currently I am building [Velve](https://github.com/velve-dev), a European deployment platform.
 
 **Selected work:** 
 
