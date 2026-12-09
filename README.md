@@ -10,6 +10,7 @@ Currently I am building [Velve](https://velve.dev), a European deployment platfo
 
 - [whodis](https://github.com/Levo-Studio/whodis) 
 - [Score](https://github.com/Levo-Studio/score)  
-- [Reps](https://github.com/Levo-Studio/reps) 
+- [Reps](https://github.com/Levo-Studio/reps)
+- [My Portfolio](https://github.com/Levo-Studio/juliusgrimm-portfolio-2026)
 
 [juliusgrimm.dev](https://juliusgrimm.dev) · [LinkedIn](https://linkedin.com/in/julius-gr/) · me@juliusgrimm.dev
